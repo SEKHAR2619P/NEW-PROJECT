@@ -1,0 +1,9 @@
+index.html
+/* General body styling */
+body {
+  font-family: Arial, sans-serif; /* Sets the default font */
+  background-color: #f4f4f4; /* Light grey background */
+  margin: 20px; /* Adds space around the body content */
+  color: #333; /* Dark grey text color */
+}
+
